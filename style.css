@@ -1,0 +1,106 @@
+/* https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/025.png */
+/* https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/International_Pok%C3%A9mon_logo.svg/1280px-International_Pok%C3%A9mon_logo.svg.png */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    padding: 10px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+section{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    position: relative;
+}
+
+.left{
+    background-color: #FCC60D;
+    height: 100%;
+    width: 60%;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    padding: 20px 30px;
+}
+
+.left .content{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.left .content h3{
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+.left .content h1{
+    font-size: 90px;
+    letter-spacing: 1.5px;
+}
+.left .content p{
+    word-spacing: 2px;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 20px;
+}
+.left .date{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.left .date span{
+    font-weight: 800;
+}
+.line{
+    width: 35px;
+    height: 1.5px;
+    background-color: black;
+}
+
+
+.right{
+    background-color: #FBE8B5;
+    height: 100%;
+    width: 40%;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding: 20px 30px;
+}
+
+.right .circle-icon{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    position: absolute;
+    bottom: 300px;
+    right: 30px;
+}
+
+.ri-circle-fill{
+    font-size: 10px;
+    color: #FAC311;
+}
+#unique{
+    color: black;
+    font-size: 14px;
+}
+
+.right .ri-menu-line{
+    display: flex;
+    justify-content: end;
+    font-size: 40px;
+}
+
+.pikachu-img{
+    position: absolute;
+    left: 48%;
+    top: 20%;
+}
